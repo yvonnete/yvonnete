@@ -12,7 +12,7 @@
 
 I'm a software developer passionate about building practical and user-friendly applications. I work across frontend, UI/UX design and full-stack development, with a focus on clean, intuitive, and user-focused digital experiences.
 
-- Currently working as Office Staff at DM8 Composites, Danao, Cebu
+- Currently working as Software Developer at DM8 Composites, Danao, Cebu
 - Focus areas: Web Development, UI/UX Design, Frontend Development
 - Portfolio: in progress
 
